@@ -24,4 +24,35 @@
 TYPES OF RESERVED INSTANCES:
 
 
+* Standard reserved instances -  It provides a discount of upto 75% off on demand. Useful for applications in steady state.
+* Convertible reserved instances- It provides a discount of upto 54% of f on demand. Useful for applications in steady state.
+* Scheduled reserved instances - Scheduled Reserved Instances are available to launch within the specified time window you reserve.
+It allows you to match your capacity reservation to a predictable recurring schedule that only requires a fraction of a day, a week, or a month.
+
+
+SPOT INSTANCES:
+
+what is spot instance in AWS?
+A Spot Instance in AWS (Amazon Web Services) is a spare Amazon Elastic Compute Cloud (EC2) instance that you can bid on to run your applications. 
+Spot Instances are typically available at a lower price compared to On-Demand instances, but they come with the caveat that AWS can reclaim them if it needs the capacity back.
+ They’re a cost-effective option for workloads that can handle interruptions, such as batch processing, data analysis, and development/testing environments.
+Spot instances are helpful in running applications that have flexible start and end time.
+
+DEDICATED HOST:
+
+An AWS Dedicated Host is a physical server fully dedicated to running your EC2 instances.
+ Unlike standard EC2 instances where the underlying hardware is shared with other AWS customers, a Dedicated Host provides you with more control and visibility over the hardware your instances are running on.
+The physical EC2 server is the dedicated host that can help you to reduce costs by allowing you to use your existing server-bound software licenses.
+ For example, Vmware, Oracle, SQL Server depending on the licenses that you can bring over to AWS and then they can use the Dedicated host.
+
+Key benefits of using Dedicated Hosts:
+
+Compliance and Regulatory Requirements: Helps meet strict compliance requirements that mandate physical isolation.
+
+Software Licensing: Allows you to use your own software licenses, which can lead to cost savings.
+
+Control and Visibility: Provides insight into the number of sockets, cores, and host-level maintenance, aiding in capacity planning.
+
+
+
 

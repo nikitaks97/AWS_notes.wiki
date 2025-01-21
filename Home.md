@@ -6,7 +6,7 @@
 *  You can scale the compute capacity up and down as per the computing requirement changes. Amazon EC2 changes the economics of computing by allowing you to pay only for the resources that you actually use.
 *  Rather than you previously buy physical servers, you would look for a server that has more CPU capacity, RAM capacity and you buy a server over 5 year term,
 *  Amazon EC2 provides the developers with the tools to build resilient applications that isolate themselves from some common scenarios.
-EC2 PRICING OPTIONS:
+ * EC2 PRICING OPTIONS:
  ** ON DEMAND**
 
 *  On Demand It allows you to pay a fixed rate by the hour or even by the second with no commitment.

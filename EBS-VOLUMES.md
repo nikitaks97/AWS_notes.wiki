@@ -58,7 +58,11 @@ It cannot be a boot volume.
 Size can be 500 Gib to 16 TiB.
 Supports upto 250 IOPS.
 
-# Magnetic Volume
+# Magnetic Volume:
 
+It is the lowest cost storage among all EBS volumes per gb.
+Ideal for applications where the data is accessed infrequently.
+It is useful where the lowest cost is important.
+Magnetic volume is the only hard disk that can be booted. Therefore, its a boot volume.
 
 

@@ -38,3 +38,11 @@ EBS - backed Instances
 * In EBS - backed instances, you will be charged or billed for the storage of static data such as operating systems files, etc.
 * The cost of adding the EBS Volume to an EC2 instance is minimal.
 
+# Instance Store - backed Instances
+* In Instance-Store, an instance consists of storage approx 1 TB or 2 TB which is temporary storage. 
+* As soon as the instance is terminated, all the data will be lost. For example, if you launch an instance, and deploy the database in it. 
+* If you delete an instance, then all the data will be lost and this becomes the challenge. 
+* In such a scenario, you can add an additional EBS Volume that also stores the data, so even if you delete an instance, your data would not be lost.
+* In this case, EBS Volume is not a root volume. It's an additional volume that you attach to your EC2 instance manually.
+
+

@@ -58,6 +58,11 @@ The X-Forwarded-For-Header is used to determine the IP address of a client when 
 
 # Working of X-Forwarded-For-Header
 
+* A user is on the Ipv4 address, i.e., 124.12.3.23.
+* A user is sending a request to the classic load balancer which in turn folded the request into an EC2 instance. An EC2 instance is going to use the private address, i.e., 10.0.0.23 and this is the only address which is seen by an EC2 instance.
+* An EC2 instance is capturing only private address as Classis Load balancer encompasses the Public IP address. The public address is needed as it provides valuable information such as "who are using your website".
+* An EC2 instance gets the Ipv4 address in the form of X-Forwarded-For request Header from the Classic load balancer.
+
 
 
 

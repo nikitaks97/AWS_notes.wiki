@@ -17,6 +17,10 @@ Load Balancer is a virtual machine or appliance that balances your web applicati
 * AWS is a powerful tool for handling large amounts of traffic at the connection level (Layer 4). 
 * It can balance TCP, UDP, and TLS traffic and is designed for scenarios that require ultra-low latency. 
 * The NLB is perfect for handling millions of requests per second while maintaining high throughput and sub-millisecond latencies.
+It is operated at the Layer 4 of the OSI model.
+* It makes routing decisions at the transport layer (TCP/SSL), and it can handle millions of requests per second.
+* When a load balancer receives a connection, it then selects a target from the target group by using a flow hash routing algorithm. It opens the TCP connection to the selected target of the port and forwards the request without modifying the headers.
+* It is best suited for load balancing the TCP traffic when high performance is required.
 
 Here are some key features of Network Load Balancer:
 

@@ -65,3 +65,13 @@ Protocols: RS232, 100BaseTX, ISDN, 11,
 
 
 ![image](https://github.com/user-attachments/assets/d435d03f-d2ed-488d-91d5-77abf4a5bc8f)
+
+
+Advantages of the OSI Model
+* Each OSI Layer serves a specific subnet or task: Each layer in the OSI model has a defined role and responsibility in network communication.
+* Establish connections with different types of computers: This is typically a function of the Transport Layer (Layer 4), which manages end-to-end communication.
+* Supports multiple routing protocols: Network Layer (Layer 3) is responsible for routing and choosing the best path for data packets.
+* Provide common reference points between network professionals: The OSI model offers a common framework and terminology for network professionals.
+* Interoperable technology between networks and devices: The OSI model promotes interoperability by standardizing communication protocols.
+* Supports connectionless and connection-oriented services: This distinction between connectionless (e.g., UDP) and connection-oriented (e.g., TCP) services is relevant to the Transport Layer.
+* Easily standardize router, switch, motherboard, and other hardware: The OSI model helps standardize networking protocols and interfaces, making it easier to design and manufacture networking hardware.

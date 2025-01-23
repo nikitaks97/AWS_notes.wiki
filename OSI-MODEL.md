@@ -62,3 +62,6 @@ Physical Layer
 It is responsible for the actual physical connection between two devices. It sends bits from one computer to another computer. Here the data converts from Digital signals into analogue signals and vice-versa and we call it Modulator and De-Modulator. Here we use connectors like RJ45 and RJ47.
 
 Protocols: RS232, 100BaseTX, ISDN, 11,
+
+
+![image](https://github.com/user-attachments/assets/d435d03f-d2ed-488d-91d5-77abf4a5bc8f)

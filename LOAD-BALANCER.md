@@ -39,6 +39,11 @@ Here are some key features of Network Load Balancer:
 
 * A Classic Load Balancer (CLB), also known as the Elastic Load Balancer (ELB), is one of the oldest and most basic types of load balancers offered by AWS.
 *  It operates at both the request level (Layer 7) and connection level (Layer 4), making it versatile but not as feature-rich as the newer Application Load Balancer (ALB) and Network Load Balancer (NLB).
+* It routes the traffic between clients and backend servers based on IP address.
+* For example, an Elastic Load balancer receives a request from a client on TCP port 80, it will then routes the request to a specified port of backend servers. The port on which the Load Balancer routes to the target server will be having port number 80. The backend server will then send the requested data back to the ELB, which will then forward the Backend server reply to the client. According to the client's perspective, the request has been fulfilled by the ELB, not by the backend server.
+* Classic Load balancers are legacy Elastic load balancers.
+* It can also be used for load balancing the HTTP or HTTPs traffic and use layer 7-specific features, such as X-forwarded and sticky sessions.
+* You can also use the Layer 4 load balancing for applications that rely purely on the TCP protocol.
 
 
 

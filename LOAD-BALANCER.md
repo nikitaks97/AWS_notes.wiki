@@ -64,6 +64,7 @@ The X-Forwarded-For-Header is used to determine the IP address of a client when 
 * An EC2 instance gets the Ipv4 address in the form of X-Forwarded-For request Header from the Classic load balancer.
 
 
+![image](https://github.com/user-attachments/assets/c7eda9e1-452c-45b4-ada5-1ec21a30bb3d)
 
 
 

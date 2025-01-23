@@ -4,4 +4,31 @@ Load Balancer is a virtual machine or appliance that balances your web applicati
 
 ![image](https://github.com/user-attachments/assets/ece31edc-abda-4723-a1ba-bee222e7f241)
 
+# Application Load Balancer
+
+* An Application Load Balancer operates at the request level (Layer 7), routing traffic to targets such as EC2 instances, containers, and IP addresses based on the content of the request.
+*  It's ideal for advanced load balancing of HTTP and HTTPS traffic, making it great for modern application architectures like microservices and container-based applications
+* It is operated at Layer 7 of the OSI Model.
+* Application load balancers are intelligent, sending specific requests to specific web servers.
+
+# Network Load Balancer 
+
+* AWS is a powerful tool for handling large amounts of traffic at the connection level (Layer 4). 
+* It can balance TCP, UDP, and TLS traffic and is designed for scenarios that require ultra-low latency. 
+* The NLB is perfect for handling millions of requests per second while maintaining high throughput and sub-millisecond latencies.
+
+Here are some key features of Network Load Balancer:
+
+* High Throughput: Can handle millions of requests per second.
+
+* Low Latency: Offers ultra-low latency for high-performance applications.
+
+* Static IP: Each NLB provides a single static IP per Availability Zone, which can simplify your network configuration.
+
+* Zonal Isolation: NLBs are resilient to zone failures, ensuring high availability.
+
+* TLS Termination: Offloads TLS encryption and decryption from your applications.
+
+
+
 

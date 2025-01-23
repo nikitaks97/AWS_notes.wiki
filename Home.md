@@ -26,6 +26,7 @@ TYPES OF RESERVED INSTANCES:
 
 * Standard reserved instances -  It provides a discount of upto 75% off on demand. Useful for applications in steady state.
 * Convertible reserved instances- It provides a discount of upto 54% of f on demand. Useful for applications in steady state.
+* It provides the feature that has the capability to change the attributes of RI as long as the exchange results in the creation of Reserved Instances of equal or greater value.
 * Scheduled reserved instances - Scheduled Reserved Instances are available to launch within the specified time window you reserve.
 It allows you to match your capacity reservation to a predictable recurring schedule that only requires a fraction of a day, a week, or a month.
 

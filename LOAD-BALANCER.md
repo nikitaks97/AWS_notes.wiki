@@ -37,8 +37,8 @@ Here are some key features of Network Load Balancer:
 
 # Classic Load Balancer
 
-
-
+* A Classic Load Balancer (CLB), also known as the Elastic Load Balancer (ELB), is one of the oldest and most basic types of load balancers offered by AWS.
+*  It operates at both the request level (Layer 7) and connection level (Layer 4), making it versatile but not as feature-rich as the newer Application Load Balancer (ALB) and Network Load Balancer (NLB).
 
 
 

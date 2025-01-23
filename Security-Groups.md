@@ -47,7 +47,7 @@ EBS - backed Instances
 
 
 # Why EBS - backed instance is more popular than Instance Store - backed instance?
-Instance Store - backed instances
+## Instance Store - backed instances
 AMI
 * In Instance Store - backed instance, if you launch an instance, it would be in a pending state. 
 * After pending state, an instance comes in a running state then it would be in a shutting down state. 
@@ -56,7 +56,7 @@ AMI
 *  In instance store, my instance would be running 24 hrs a day as it has no stopped state. Therefore, it would cost 72 dollars a month.
 
 
-EBS - backed Instances
+## EBS - backed Instances
 AMI
 * In EBS - backed instances, an instance can be either in a running state or in a stopped state.
 *  In this case, Amazon would cost you only for a running state, not for a stopped state. For example, if you want to run an instance for 4 hours a day and it would cost you 10 cents per hour. 

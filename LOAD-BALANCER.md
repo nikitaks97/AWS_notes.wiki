@@ -45,5 +45,22 @@ Here are some key features of Network Load Balancer:
 * It can also be used for load balancing the HTTP or HTTPs traffic and use layer 7-specific features, such as X-forwarded and sticky sessions.
 * You can also use the Layer 4 load balancing for applications that rely purely on the TCP protocol.
 
+#Load Balancer Errors
+
+##Classic Load Balancer
+* If you get an error 504, this is a gateway timeout error. A Load balancer is still available, but it has a problem in communicating with the EC2 instance. If your application stops responding, the ELB (Classic Load Balancer) responds with a 504 error. This means that the application is having issues and it could be either at the web server layer or the Database layer.
+
+In order to troubleshoot where the application is failing, and scale it up or out where possible.
+
+X-Forwarded-For-Header
+
+The X-Forwarded-For-Header is used to determine the IP address of a client when you use a classic load balancer.
+
+# Working of X-Forwarded-For-Header
+
+
+
+
+
 
 

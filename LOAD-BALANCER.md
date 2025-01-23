@@ -6,6 +6,7 @@ Load Balancer is a virtual machine or appliance that balances your web applicati
 
 # Application Load Balancer
 
+* An Amazon Web Services (AWS) launched a new load balancer known as an Application load balancer (ALB) on August 11, 2016.
 * An Application Load Balancer operates at the request level (Layer 7), routing traffic to targets such as EC2 instances, containers, and IP addresses based on the content of the request.
 *  It's ideal for advanced load balancing of HTTP and HTTPS traffic, making it great for modern application architectures like microservices and container-based applications
 * It is operated at Layer 7 of the OSI Model.

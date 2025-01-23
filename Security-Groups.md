@@ -71,5 +71,13 @@ https://github.com/user-attachments/assets/7e40da87-ca59-4383-94c9-869e11fdf8
 ![Screenshot 2025-01-23 115030](https://github.com/user-attachments/assets/9ba7270f-0f02-4aca-af97-17f52952cfe4)
 a0
 
+#Creating AMI 
+
+Important points to remember:
+* To create a snapshot for Amazon EBS Volumes that serve as root devices, you should stop the instance before taking the snapshot.
+* Snapshots of encrypted volumes are encrypted automatically.
+* Volumes restored from the encrypted snapshots are encrypted automatically.
+* You can share snapshots, but only if they are unencrypted.
+* These snapshots can be shared with other AWS accounts or made publi
 
 

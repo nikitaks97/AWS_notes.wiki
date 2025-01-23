@@ -46,3 +46,17 @@ EBS - backed Instances
 * In this case, EBS Volume is not a root volume. It's an additional volume that you attach to your EC2 instance manually.
 
 
+# Why EBS - backed instance is more popular than Instance Store - backed instance?
+Instance Store - backed instances
+AMI
+* In Instance Store - backed instance, if you launch an instance, it would be in a pending state. 
+* After pending state, an instance comes in a running state then it would be in a shutting down state. 
+* Amazon would charge you only when it is in a running state. When you terminate an instance, Amazon would not charge you any cost.
+*  For example, if you want to run an instance for 4 hours a day and it would cost you 10 cents per hour.
+*  In instance store, my instance would be running 24 hrs a day as it has no stopped state. Therefore, it would cost 72 dollars a month.
+
+
+
+
+
+

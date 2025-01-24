@@ -189,5 +189,25 @@ Enhanced Networking: Improves network performance by reducing latency and increa
 
 Elastic Fabric Adapter (EFA): For applications requiring high levels of inter-node communications, like HPC.
 
++-----------------------+----------------------+-------------------------------+
+|   Instance Family     |   Primary Resource   |         Use Cases             |
++-----------------------+----------------------+-------------------------------+
+| General Purpose       | Balanced CPU & Memory| Web servers, app servers      |
+| (A, T, M)             |                      | Small & mid-size databases    |
++-----------------------+----------------------+-------------------------------+
+| Compute Optimized     | High CPU performance | High-traffic front-end fleets |
+| (C)                   |                      | Scientific modeling, gaming   |
++-----------------------+----------------------+-------------------------------+
+| Memory Optimized      | Large memory size    | Big data analytics, caching   |
+| (R, X)                |                      | Real-time processing          |
++-----------------------+----------------------+-------------------------------+
+| Accelerated Computing | GPUs & specialized HW| Machine learning, HPC         |
+| (P, G, Inf, Trn)      |                      | 3D rendering, inference       |
++-----------------------+----------------------+-------------------------------+
+| Storage Optimized     | Local storage IOPS   | NoSQL DBs, data warehouses    |
+| (I, D)                |                      | Log processing, analytics     |
++-----------------------+----------------------+-------------------------------+
+| High Memory           | Massive memory sizes | SAP HANA, large in-memory DBs |
++-----------------------+----------------------+-------------------------------+
 
 

@@ -171,7 +171,7 @@ Leverage Spot Instances: For flexible workloads, use Spot Instances to reduce co
 Implement Auto Scaling: Automatically adjust the number of instances based on demand to optimize costs and performance.
 
 Exploring Further
-Specialized Instance Types:
+# Specialized Instance Types:
 
 Micro Instances: For very light workloads.
 

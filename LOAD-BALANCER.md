@@ -66,14 +66,14 @@ The X-Forwarded-For-Header is used to determine the IP address of a client when 
 
 ![image](https://github.com/user-attachments/assets/c7eda9e1-452c-45b4-ada5-1ec21a30bb3d)
 
-
+# Gateway Load Balancer
 
 A Gateway Load Balancer is a type of load balancer designed to distribute traffic across multiple virtual appliances, such as firewalls, intrusion detection systems, and deep packet inspection systems. It operates at the network layer (Layer 3) of the OSI model, listening for all IP packets across all ports and forwarding traffic to the specified target group1.
 
 Key Features:
 Transparent Network Gateway: Acts as a single entry and exit point for all traffic.
 
-# Gateway Load Balancer
+
 
 Traffic Distribution: Distributes traffic while scaling virtual appliances with demand.
 

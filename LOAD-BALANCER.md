@@ -68,5 +68,40 @@ The X-Forwarded-For-Header is used to determine the IP address of a client when 
 
 
 
+A Gateway Load Balancer is a type of load balancer designed to distribute traffic across multiple virtual appliances, such as firewalls, intrusion detection systems, and deep packet inspection systems. It operates at the network layer (Layer 3) of the OSI model, listening for all IP packets across all ports and forwarding traffic to the specified target group1.
+
+Key Features:
+Transparent Network Gateway: Acts as a single entry and exit point for all traffic.
+
+# Gateway Load Balancer
+
+Traffic Distribution: Distributes traffic while scaling virtual appliances with demand.
+
+Flow Stickiness: Maintains flow stickiness to a specific target appliance using 5-tuple (default), 3-tuple, or 2-tuple.
+
+Protocol Support: Uses the GENEVE protocol on port 6081 for communication.
+
+Private Connectivity: Uses Gateway Load Balancer endpoints for secure traffic exchange across VPC boundaries.
+
+Benefits:
+Scalability: Automatically scales virtual appliances based on demand.
+
+Availability: Monitors the health of registered targets and routes traffic only to healthy ones.
+
+Cost Management: Helps manage costs by scaling resources as needed.
+
+Operational Efficiency: Reduces operational overhead by centralizing third-party virtual appliances.
+
+Use Cases:
+Firewalls
+
+Intrusion Detection and Prevention Systems
+
+Deep Packet Inspection Systems
+
+DDoS Protection
+
+Traffic Mirroring
+
 
 
